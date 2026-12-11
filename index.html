@@ -34,9 +34,11 @@
                 </div>
             </section>
             <!--Interactice Map Placeholder (Ready fror Map API)-->
+            <!--Interactive Campus Map & Live Weather-->
             <section class="mb-4">
-                <div id="map-container" class="border rounded bg-light d-flex align-items-center justify-content-center" style="height: 250px;">
-                    <p class="text-muted mb-0">Interactive Adrian College Campus Map (API Integration Placeholder)</p>
+                <div id="map-container" class="border rounded bg-light p-3 text-center">
+                    <p id="campus-weather" class="fw-semibold mb-1">Loading Adrian campus weather...</p>
+                    <p id="selected-building-label" class="small text-muted mb-0">Click "Directions" on any building below to open Google Maps.</p>
                 </div>
             </section>
             <!--Building Cards List-->
@@ -45,9 +47,7 @@
                     <!--Merillat Center Card-->
                 <div class="col-sm-6 col-lg-3 campus-card" data-category="athletics" data-open="8" data-close="24">
                     <div class="card h-100 shadow-sm text-center">
-                        <div class="bg-light border-bottom d-flex align-items-center justify-content-center text-muted small" style="height: 85px;">
-                            Building Image
-                        </div>
+                        <img src="images/merillat-center.webp" class="card-img-top" alt="Exterior of Merillat Sport and Fitness Center at Adrian College">
                         <div class="card-body p-2 d-flex flex-column justify-content-between">
                             <div>
                                 <h2 class="h6 card-title mb-1">Merillat Sport & Fitness Center</h2>
@@ -70,9 +70,7 @@
                 <!--Shipmen Library Card-->
                 <div class="col-sm-6 col-lg-3 campus-card" data-category="academic" data-open="8" data-close="24">
                     <div class="card h-100 shadow-sm text-center">
-                        <div class="bg-light border-bottom d-flex align-items-center justify-content-center text-muted small" style="height: 85px;">
-                            Building Image
-                        </div>
+                        <img src="images/shipman-library.jpg" class="card-img-top" alt="Exterior of Shipman Library at Adrian College">
                         <div class="card-body p-2 d-flex flex-column justify-content-between">
                             <div>
                                 <h2 class="h6 card-title mb-1">Shipmen Library</h2>
@@ -95,9 +93,7 @@
                 <!--Ritchie Marketplace Card (Link to Dining Page)-->
                 <div class="col-sm-6 col-lg-3 campus-card" data-category="dining" data-open="7" data-close="21">
                     <div class="card h-100 shadow-sm text-center">
-                        <div class="bg-light border-bottom d-flex align-items-center justify-content-center text-muted small" style="height: 85px;">
-                            Building Image
-                        </div>
+                       <img src="images/ritchie-marketplace.jpg" class="card-img-top" alt="Exterior of Ritchie Marketplace dining hall at Adrian College">
                         <div class="card-body p-2 d-flex flex-column justify-content-between">
                             <div>
                                 <h2 class="h6 card-title mb-1">Ritchie Marketplace</h2>
@@ -121,9 +117,7 @@
                 <!--Caine Student Center-->
                 <div class="col-sm-6 col-lg-3 campus-card" data-category="dining" data-open="7" data-close="23">
                     <div class="card h-100 shadow-sm text-center">
-                        <div class="bg-light border-bottom d-flex align-items-center justify-content-center text-muted small" style="height: 85px;">
-                            Building Image
-                        </div>
+                        <img src="images/caine-student-center.jpg" class="card-img-top" alt="Exterior of Caine Student Center at Adrian College">
                         <div class="card-body p-2 d-flex flex-column justify-content-between">
                             <div>
                                 <h2 class="h6 card-title mb-1">Caine Student Center</h2>
@@ -147,9 +141,7 @@
                 <!--Jones/Peelle-->
                 <div class="col-sm-6 col-lg-3 campus-card" data-category="academic" data-open="7" data-close="21">
                     <div class="card h-100 shadow-sm text-center">
-                        <div class="bg-light border-bottom d-flex align-items-center justify-content-center text-muted small" style="height: 85px;">
-                            Building Image
-                        </div>
+                        <img src="images/Peelle-hall.jpg" class="card-img-top" alt="Exterior of Jones and Peelle Hall at Adrian College">
                         <div class="card-body p-2 d-flex flex-column justify-content-between">
                             <div>
                                 <h2 class="h6 card-title mb-1">Jones/Peelle Hall</h2>
@@ -172,9 +164,7 @@
                 <!--Mahan-->
                 <div class="col-sm-6 col-lg-3 campus-card" data-category="academic" data-open="7" data-close="22">
                     <div class="card h-100 shadow-sm text-center">
-                        <div class="bg-light border-bottom d-flex align-items-center justify-content-center text-muted small" style="height: 85px;">
-                            Building Image
-                        </div>
+                        <img src="images/mahan-hall.jpg" class="card-img-top" alt="Exterior of Mahan Hall at Adrian College">
                         <div class="card-body p-2 d-flex flex-column justify-content-between">
                             <div>
                                 <h2 class="h6 card-title mb-1">Mahan Hall</h2>
@@ -197,9 +187,7 @@
                 <!--Rush-->
                 <div class="col-sm-6 col-lg-3 campus-card" data-category="academic" data-open="8" data-close="22">
                     <div class="card h-100 shadow-sm text-center">
-                        <div class="bg-light border-bottom d-flex align-items-center justify-content-center text-muted small" style="height: 85px;">
-                            Building Image
-                        </div>
+                        <img src="images/rush-center.jpg" class="card-img-top" alt="Exterior of Rush building at Adrian College">
                         <div class="card-body p-2 d-flex flex-column justify-content-between">
                             <div>
                                 <h2 class="h6 card-title mb-1">Rush</h2>
@@ -222,9 +210,7 @@
                 <!--Valade-->
                 <div class="col-sm-6 col-lg-3 campus-card" data-category="academic" data-open="7" data-close="20">
                     <div class="card h-100 shadow-sm text-center">
-                        <div class="bg-light border-bottom d-flex align-items-center justify-content-center text-muted small" style="height: 85px;">
-                            Building Image
-                        </div>
+                        <img src="images/valade-hall.webp" class="card-img-top" alt="Exterior of Valade Hall at Adrian College">
                         <div class="card-body p-2 d-flex flex-column justify-content-between">
                             <div>
                                 <h2 class="h6 card-title mb-1">Valade Hall</h2>
@@ -247,9 +233,7 @@
                 <!--Stanton Administration Building-->
                 <div class="col-sm-6 col-lg-3 campus-card" data-category="academic" data-open="8" data-close="17">
                     <div class="card h-100 shadow-sm text-center">
-                        <div class="bg-light border-bottom d-flex align-items-center justify-content-center text-muted small" style="height: 85px;">
-                            Building Image
-                        </div>
+                        <img src="images/stanton-administration.jpg" class="card-img-top" alt="Exterior of Stanton Administration Building at Adrian College">
                         <div class="card-body p-2 d-flex flex-column justify-content-between">
                             <div>
                                 <h2 class="h6 card-title mb-1">Stanton Administration Building</h2>
@@ -269,37 +253,10 @@
                         </div>
                     </div>
                 </div>
-                <!--Goldsmith Center-->
-                <div class="col-sm-6 col-lg-3 campus-card" data-category="academic" data-open="7" data-close="22">
-                    <div class="card h-100 shadow-sm text-center">
-                        <div class="bg-light border-bottom d-flex align-items-center justify-content-center text-muted small" style="height: 85px;">
-                            Building Image
-                        </div>
-                        <div class="card-body p-2 d-flex flex-column justify-content-between">
-                            <div>
-                                <h2 class="h6 card-title mb-1">Goldsmith Center</h2>
-                                <div class="mb-2">
-                                    <span class="badge status-badge text-nowrap">Checking...</span>
-                                </div>
-                            </div>
-                            <div>
-                                <div class="d-flex justify-content-center flex-wrap gap-1">
-                                    <button class="btn btn-primary btn-sm">Directions</button>
-                                    <button class="btn btn-outline-secondary btn-sm hours-btn">View Hours</button>
-                                </div>
-                                <p class="card-text small text-muted mt-2 mb-0 hours-text" style="display: none;">
-                                    <strong>Hours:</strong> Mon - Sat: 7:00 AM - 10:00 PM | Sun: 12:00 PM - 10:00 PM
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
                 <!--Downs Hall-->
                 <div class="col-sm-6 col-lg-3 campus-card" data-category="academic" data-open="8" data-close="22">
                     <div class="card h-100 shadow-sm text-center">
-                        <div class="bg-light border-bottom d-flex align-items-center justify-content-center text-muted small" style="height: 85px;">
-                            Building Image
-                        </div>
+                        <img src="images/downs-hall.jpeg" class="card-img-top" alt="Exterior of Downs Hall at Adrian College">
                         <div class="card-body p-2 d-flex flex-column justify-content-between">
                             <div>
                                 <h2 class="h6 card-title mb-1">Downs Hall</h2>
